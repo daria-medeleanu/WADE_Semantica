@@ -1,0 +1,8 @@
+PROCEDURA OPERATIONALA - Regula R-12 (versiunea 3, in vigoare din 2025-01-01)
+
+Daca temperatura uleiului unui transformator depaseste 85 C trei zile la rand,
+iar supraincalzirea nu se explica prin cauze externe (sarcina peste 90% sau
+temperatura exterioara peste 35 C), transformatorul se programeaza pentru inspectie.
+
+Oprirea pentru inspectie trebuie aprobata de seful de tura.
+Decizia se inregistreaza impreuna cu citirile care au stat la baza ei.

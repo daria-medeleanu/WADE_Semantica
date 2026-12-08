@@ -1,0 +1,13 @@
+[
+  {
+    "id": "DEC-2026-04-T09",
+    "categorie": "mentenanta",
+    "scenariu": "Supraincalzire transformator T-09 trei zile la rand, fara cauza externa",
+    "motivare": "Productie solara mare in aprilie; inspectia a fost amanata cu doua saptamani",
+    "rezultat": "Inspectie amanata. Avarie la T-09 dupa 9 zile: pompa de racire defecta, 6 ore fara productie",
+    "incredere": 0.6,
+    "decis_de": "Ioana Radu",
+    "moment": "2026-04-03T08:00:00",
+    "echipament": "T-09"
+  }
+]

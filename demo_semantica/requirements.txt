@@ -1,0 +1,4 @@
+# Testat cu Python 3.13 si aceste versiuni (decembrie 2026). Semantica cere Python 3.10 - 3.13.
+semantica[shacl,explorer]==0.7.0
+# Optional, doar pentru scena 4 cu apel direct la model:
+# anthropic

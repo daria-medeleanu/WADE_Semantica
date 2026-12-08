@@ -1,0 +1,34 @@
+# Ontologia OWL pentru demo (scrisa de om, pornind de la propunerea automata din scena 2).
+# Spune CE TIPURI de lucruri exista si CE LEGATURI pot avea intre ele.
+@prefix :     <https://exemplu.ro/solar#> .
+@prefix owl:  <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd:  <http://www.w3.org/2001/XMLSchema#> .
+
+<https://exemplu.ro/solar> a owl:Ontology ;
+    rdfs:label "Ontologie parc solar - demo trasabilitate" .
+
+# ---------- Clase (tipuri de noduri) ----------
+:Echipament    a owl:Class ; rdfs:label "Echipament" .
+:Transformator a owl:Class ; rdfs:subClassOf :Echipament ; rdfs:label "Transformator" .
+:Senzor        a owl:Class ; rdfs:subClassOf :Echipament ; rdfs:label "Senzor" .
+:Componenta    a owl:Class ; rdfs:subClassOf :Echipament ; rdfs:label "Componenta (ex. pompa de racire)" .
+:Citire        a owl:Class ; rdfs:label "Citire de senzor" .
+:Regula        a owl:Class ; rdfs:label "Regula din procedura" .
+:Persoana      a owl:Class ; rdfs:label "Persoana" .
+:Decizie       a owl:Class ; rdfs:label "Decizie" .
+:Document      a owl:Class ; rdfs:label "Document (raport, procedura)" .
+
+# ---------- Legaturi intre noduri ----------
+:areSenzor    a owl:ObjectProperty ; rdfs:domain :Transformator ; rdfs:range :Senzor .
+:aMasurat     a owl:ObjectProperty ; rdfs:domain :Senzor ;        rdfs:range :Citire .
+:bazatPe       a owl:ObjectProperty ; rdfs:domain :Decizie ; rdfs:range :Citire .
+:justificatDe  a owl:ObjectProperty ; rdfs:domain :Decizie ; rdfs:range :Regula .
+:aprobatDe     a owl:ObjectProperty ; rdfs:domain :Decizie ; rdfs:range :Persoana .
+:vizeaza      a owl:ObjectProperty ; rdfs:domain :Decizie ;       rdfs:range :Echipament .
+
+# ---------- Atribute (valori simple) ----------
+:valoareC     a owl:DatatypeProperty ; rdfs:domain :Citire ;  rdfs:range xsd:decimal .
+:moment       a owl:DatatypeProperty ; rdfs:range xsd:dateTime .
+:functie      a owl:DatatypeProperty ; rdfs:domain :Persoana ; rdfs:range xsd:string .
+:prag         a owl:DatatypeProperty ; rdfs:domain :Regula ;   rdfs:range xsd:decimal .

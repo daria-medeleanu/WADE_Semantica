@@ -1,0 +1,49 @@
+# Reguli SHACL scrise de om: ce date AU VOIE sa intre in graf.
+# Primele trei reguli sunt "regula de trasabilitate" a firmei:
+# nicio decizie fara citire la baza, fara regula care o justifica si fara aprobator.
+@prefix :    <https://exemplu.ro/solar#> .
+@prefix sh:  <http://www.w3.org/ns/shacl#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+:DecizieShape a sh:NodeShape ;
+    sh:targetClass :Decizie ;
+    sh:property [
+        sh:path :bazatPe ;
+        sh:minCount 1 ;
+        sh:class :Citire ;
+        sh:message "Decizia trebuie sa aiba cel putin o citire la baza." ] ;
+    sh:property [
+        sh:path :justificatDe ;
+        sh:minCount 1 ;
+        sh:class :Regula ;
+        sh:message "Decizia trebuie justificata de o regula." ] ;
+    sh:property [
+        sh:path :aprobatDe ;
+        sh:minCount 1 ;
+        sh:class :Persoana ;
+        sh:message "Decizia trebuie aprobata de o persoana." ] ;
+    sh:property [
+        sh:path :vizeaza ;
+        sh:minCount 1 ;
+        sh:message "Decizia trebuie sa spuna ce echipament vizeaza." ] .
+
+:CitireShape a sh:NodeShape ;
+    sh:targetClass :Citire ;
+    sh:property [
+        sh:path :valoareC ;
+        sh:datatype xsd:decimal ;
+        sh:minCount 1 ; sh:maxCount 1 ;
+        sh:minInclusive -50.0 ; sh:maxInclusive 150.0 ;
+        sh:message "Citirea trebuie sa aiba exact o valoare numerica intre -50 si 150 C." ] ;
+    sh:property [
+        sh:path :moment ;
+        sh:datatype xsd:dateTime ;
+        sh:minCount 1 ;
+        sh:message "Citirea trebuie sa aiba momentul masurarii." ] .
+
+:PersoanaShape a sh:NodeShape ;
+    sh:targetClass :Persoana ;
+    sh:property [
+        sh:path :functie ;
+        sh:minCount 1 ;
+        sh:message "Persoana care aproba trebuie sa aiba functia trecuta." ] .

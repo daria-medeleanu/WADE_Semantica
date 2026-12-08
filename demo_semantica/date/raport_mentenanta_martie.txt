@@ -1,0 +1,8 @@
+RAPORT DE MENTENANTA nr. 2026-031
+Parc Solar Arad
+
+Pe 12 martie 2026 echipa de mentenanta a efectuat revizia anuala a transformatorului T14.
+Verificarile au fost facute de Andrei Ionescu conform procedurii PR-MENT-04.
+Nivelul uleiului si izolatia au fost in limite normale. Pompa de racire P-2 functiona normal,
+dar zgomotul la pornire a fost usor crescut. Recomandare: urmarire la urmatoarea revizie.
+Nu s-au constatat alte probleme.

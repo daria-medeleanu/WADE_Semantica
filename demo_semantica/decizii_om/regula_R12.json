@@ -1,0 +1,14 @@
+{
+  "_explicatie": "Regula R-12 transcrisa de expert din textul procedurii (date/procedura_R12.txt) intr-o forma pe care calculatorul o poate verifica.",
+  "id": "R-12",
+  "denumire": "Inspectie la supraincalzire repetata",
+  "prag_temp_ulei_C": 85.0,
+  "zile_consecutive": 3,
+  "cauze_externe": {
+    "sarcina_peste_pct": 90,
+    "temp_exterior_peste_C": 35
+  },
+  "aprobare_necesara": "sef de tura",
+  "in_vigoare_din": "2025-01-01T00:00:00",
+  "sursa": "date/procedura_R12.txt"
+}

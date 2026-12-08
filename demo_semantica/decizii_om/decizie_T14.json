@@ -1,0 +1,13 @@
+{
+  "_explicatie": "Propunerea de decizie pentru T-14. In demo, la prima rulare a scenei 2 campul aprobat_de este null, iar SHACL respinge decizia. Apoi scrii \"Mihai Pop\" si rulezi din nou.",
+  "id": "DEC-2026-12-T14",
+  "categorie": "mentenanta",
+  "echipament": "T-14",
+  "scenariu": "Supraincalzire transformator T-14 trei zile la rand, fara cauza externa",
+  "rezultat": "Oprire T-14 pentru inspectie, 2 decembrie 2026, 10:00-14:00",
+  "regula": "R-12",
+  "precedent": "DEC-2026-04-T09",
+  "moment": "2026-12-01T12:00:00",
+  "aprobat_de": null,
+  "functie_aprobator": "sef de tura"
+}

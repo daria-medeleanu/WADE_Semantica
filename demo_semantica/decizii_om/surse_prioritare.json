@@ -1,0 +1,8 @@
+{
+  "_explicatie": "Regula stabilita de om pentru conflicte: cand doua sisteme dau valori diferite pentru aceeasi citire, care sursa are prioritate. Valoarea cealalta NU se sterge, ramane in graf ca valoare contestata.",
+  "temp_ulei_C": {
+    "sursa_prioritara": "SCADA",
+    "motiv": "SCADA citeste direct senzorul; historian-ul primeste datele cu agregare si a avut erori de sincronizare in trecut",
+    "stabilit_de": "Elena Marin, inginer de performanta"
+  }
+}

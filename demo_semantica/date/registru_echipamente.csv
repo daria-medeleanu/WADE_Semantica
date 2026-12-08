@@ -1,0 +1,7 @@
+id,denumire,tip,parc,producator,lot,an_instalare,ultima_revizie,montat_pe
+T-14,Transformator T-14,Transformator,Parc Solar Arad,Firma A,233,2018,2026-03-12,
+T-22,Transformator T-22,Transformator,Parc Solar Arad,Firma B,410,2021,2026-05-20,
+T-09,Transformator T-09,Transformator,Parc Solar Timis,Firma A,233,2018,2026-04-15,
+S-3,Senzor temperatura ulei S-3,Senzor,Parc Solar Arad,Firma C,,2018,,T-14
+S-4,Senzor temperatura ulei S-4,Senzor,Parc Solar Arad,Firma C,,2018,,T-14
+S-7,Senzor temperatura ulei S-7,Senzor,Parc Solar Arad,Firma C,,2021,,T-22
