@@ -1,0 +1,11 @@
+<https://exemplu.ro/solar#DEC-2026-12-T14> a <https://exemplu.ro/solar#Decizie> ; <https://exemplu.ro/solar#vizeaza> <https://exemplu.ro/solar#T-14> .
+<https://exemplu.ro/solar#citire_S-3_2026-11-29T09-40> a <https://exemplu.ro/solar#Citire> ; <https://exemplu.ro/solar#valoareC> "85.4"^^<http://www.w3.org/2001/XMLSchema#decimal> ; <https://exemplu.ro/solar#moment> "2026-11-29T09:40:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://exemplu.ro/solar#citire_S-3_2026-11-30T09-40> a <https://exemplu.ro/solar#Citire> ; <https://exemplu.ro/solar#valoareC> "86.9"^^<http://www.w3.org/2001/XMLSchema#decimal> ; <https://exemplu.ro/solar#moment> "2026-11-30T09:40:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://exemplu.ro/solar#citire_S-3_2026-12-01T09-40> a <https://exemplu.ro/solar#Citire> ; <https://exemplu.ro/solar#valoareC> "87.0"^^<http://www.w3.org/2001/XMLSchema#decimal> ; <https://exemplu.ro/solar#moment> "2026-12-01T09:40:00"^^<http://www.w3.org/2001/XMLSchema#dateTime> .
+<https://exemplu.ro/solar#R-12> a <https://exemplu.ro/solar#Regula> .
+<https://exemplu.ro/solar#pers_Mihai_Pop> a <https://exemplu.ro/solar#Persoana> ; <https://exemplu.ro/solar#functie> "sef de tura" .
+<https://exemplu.ro/solar#DEC-2026-12-T14> <https://exemplu.ro/solar#bazatPe> <https://exemplu.ro/solar#citire_S-3_2026-11-29T09-40> .
+<https://exemplu.ro/solar#DEC-2026-12-T14> <https://exemplu.ro/solar#bazatPe> <https://exemplu.ro/solar#citire_S-3_2026-11-30T09-40> .
+<https://exemplu.ro/solar#DEC-2026-12-T14> <https://exemplu.ro/solar#bazatPe> <https://exemplu.ro/solar#citire_S-3_2026-12-01T09-40> .
+<https://exemplu.ro/solar#DEC-2026-12-T14> <https://exemplu.ro/solar#justificatDe> <https://exemplu.ro/solar#R-12> .
+<https://exemplu.ro/solar#DEC-2026-12-T14> <https://exemplu.ro/solar#aprobatDe> <https://exemplu.ro/solar#pers_Mihai_Pop> .

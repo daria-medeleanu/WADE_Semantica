@@ -1,0 +1,678 @@
+{
+  "graph_id": "bbb39d96-0396-4623-85f3-f7e713252b91",
+  "nodes": [
+    {
+      "id": "T-14",
+      "type": "Transformator",
+      "properties": {
+        "parc": "Parc Solar Arad",
+        "producator": "Firma A",
+        "lot": "233",
+        "ultima_revizie": "2026-03-12",
+        "sursa": "registru_echipamente.csv, rand 2",
+        "content": "Transformator T-14",
+        "valid_from": "2018-01-01T00:00:00"
+      }
+    },
+    {
+      "id": "Parc Solar Arad",
+      "type": "ParcSolar",
+      "properties": {
+        "content": "Parc Solar Arad"
+      }
+    },
+    {
+      "id": "T-22",
+      "type": "Transformator",
+      "properties": {
+        "parc": "Parc Solar Arad",
+        "producator": "Firma B",
+        "lot": "410",
+        "ultima_revizie": "2026-05-20",
+        "sursa": "registru_echipamente.csv, rand 3",
+        "content": "Transformator T-22",
+        "valid_from": "2021-01-01T00:00:00"
+      }
+    },
+    {
+      "id": "T-09",
+      "type": "Transformator",
+      "properties": {
+        "parc": "Parc Solar Timis",
+        "producator": "Firma A",
+        "lot": "233",
+        "ultima_revizie": "2026-04-15",
+        "sursa": "registru_echipamente.csv, rand 4",
+        "content": "Transformator T-09",
+        "valid_from": "2018-01-01T00:00:00"
+      }
+    },
+    {
+      "id": "Parc Solar Timis",
+      "type": "ParcSolar",
+      "properties": {
+        "content": "Parc Solar Timis"
+      }
+    },
+    {
+      "id": "S-3",
+      "type": "Senzor",
+      "properties": {
+        "parc": "Parc Solar Arad",
+        "producator": "Firma C",
+        "lot": "",
+        "ultima_revizie": "",
+        "sursa": "registru_echipamente.csv, rand 5",
+        "content": "Senzor temperatura ulei S-3",
+        "valid_from": "2018-01-01T00:00:00"
+      }
+    },
+    {
+      "id": "S-4",
+      "type": "Senzor",
+      "properties": {
+        "parc": "Parc Solar Arad",
+        "producator": "Firma C",
+        "lot": "",
+        "ultima_revizie": "",
+        "sursa": "registru_echipamente.csv, rand 6",
+        "content": "Senzor temperatura ulei S-4",
+        "valid_from": "2018-01-01T00:00:00"
+      }
+    },
+    {
+      "id": "S-7",
+      "type": "Senzor",
+      "properties": {
+        "parc": "Parc Solar Arad",
+        "producator": "Firma C",
+        "lot": "",
+        "ultima_revizie": "",
+        "sursa": "registru_echipamente.csv, rand 7",
+        "content": "Senzor temperatura ulei S-7",
+        "valid_from": "2021-01-01T00:00:00"
+      }
+    },
+    {
+      "id": "citire_S-3_2026-09-01T09:40",
+      "type": "Citire",
+      "properties": {
+        "valoare": 72.4,
+        "unitate": "C",
+        "moment": "2026-09-01T09:40:00",
+        "sursa": "date/scada_export.csv, rand 2",
+        "sarcina_pct": 63.0,
+        "temp_exterior_C": 24.0,
+        "content": "S-3: 72.4 C la 2026-09-01T09:40:00",
+        "valid_from": "2026-09-01T09:40:00"
+      }
+    },
+    {
+      "id": "citire_S-4_2026-09-01T09:40",
+      "type": "Citire",
+      "properties": {
+        "valoare": 72.1,
+        "unitate": "C",
+        "moment": "2026-09-01T09:40:00",
+        "sursa": "date/scada_export.csv, rand 3",
+        "sarcina_pct": 63.0,
+        "temp_exterior_C": 24.0,
+        "content": "S-4: 72.1 C la 2026-09-01T09:40:00",
+        "valid_from": "2026-09-01T09:40:00"
+      }
+    },
+    {
+      "id": "citire_S-7_2026-09-01T09:40",
+      "type": "Citire",
+      "properties": {
+        "valoare": 70.8,
+        "unitate": "C",
+        "moment": "2026-09-01T09:40:00",
+        "sursa": "date/scada_export.csv, rand 4",
+        "sarcina_pct": 61.0,
+        "temp_exterior_C": 24.0,
+        "content": "S-7: 70.8 C la 2026-09-01T09:40:00",
+        "valid_from": "2026-09-01T09:40:00"
+      }
+    },
+    {
+      "id": "citire_S-3_2026-11-27T09:40",
+      "type": "Citire",
+      "properties": {
+        "valoare": 79.1,
+        "unitate": "C",
+        "moment": "2026-11-27T09:40:00",
+        "sursa": "date/scada_export.csv, rand 5",
+        "sarcina_pct": 62.0,
+        "temp_exterior_C": 6.0,
+        "content": "S-3: 79.1 C la 2026-11-27T09:40:00",
+        "valid_from": "2026-11-27T09:40:00"
+      }
+    },
+    {
+      "id": "citire_S-4_2026-11-27T09:40",
+      "type": "Citire",
+      "properties": {
+        "valoare": 78.8,
+        "unitate": "C",
+        "moment": "2026-11-27T09:40:00",
+        "sursa": "date/scada_export.csv, rand 6",
+        "sarcina_pct": 62.0,
+        "temp_exterior_C": 6.0,
+        "content": "S-4: 78.8 C la 2026-11-27T09:40:00",
+        "valid_from": "2026-11-27T09:40:00"
+      }
+    },
+    {
+      "id": "citire_S-7_2026-11-27T09:40",
+      "type": "Citire",
+      "properties": {
+        "valoare": 69.5,
+        "unitate": "C",
+        "moment": "2026-11-27T09:40:00",
+        "sursa": "date/scada_export.csv, rand 7",
+        "sarcina_pct": 60.0,
+        "temp_exterior_C": 6.0,
+        "content": "S-7: 69.5 C la 2026-11-27T09:40:00",
+        "valid_from": "2026-11-27T09:40:00"
+      }
+    },
+    {
+      "id": "citire_S-3_2026-11-28T09:40",
+      "type": "Citire",
+      "properties": {
+        "valoare": 82.6,
+        "unitate": "C",
+        "moment": "2026-11-28T09:40:00",
+        "sursa": "date/scada_export.csv, rand 8",
+        "sarcina_pct": 61.0,
+        "temp_exterior_C": 5.0,
+        "content": "S-3: 82.6 C la 2026-11-28T09:40:00",
+        "valid_from": "2026-11-28T09:40:00"
+      }
+    },
+    {
+      "id": "citire_S-4_2026-11-28T09:40",
+      "type": "Citire",
+      "properties": {
+        "valoare": 82.3,
+        "unitate": "C",
+        "moment": "2026-11-28T09:40:00",
+        "sursa": "date/scada_export.csv, rand 9",
+        "sarcina_pct": 61.0,
+        "temp_exterior_C": 5.0,
+        "content": "S-4: 82.3 C la 2026-11-28T09:40:00",
+        "valid_from": "2026-11-28T09:40:00"
+      }
+    },
+    {
+      "id": "citire_S-7_2026-11-28T09:40",
+      "type": "Citire",
+      "properties": {
+        "valoare": 69.9,
+        "unitate": "C",
+        "moment": "2026-11-28T09:40:00",
+        "sursa": "date/scada_export.csv, rand 10",
+        "sarcina_pct": 60.0,
+        "temp_exterior_C": 5.0,
+        "content": "S-7: 69.9 C la 2026-11-28T09:40:00",
+        "valid_from": "2026-11-28T09:40:00"
+      }
+    },
+    {
+      "id": "citire_S-3_2026-11-29T09:40",
+      "type": "Citire",
+      "properties": {
+        "valoare": 85.4,
+        "unitate": "C",
+        "moment": "2026-11-29T09:40:00",
+        "sursa": "date/scada_export.csv, rand 11",
+        "sarcina_pct": 62.0,
+        "temp_exterior_C": 4.0,
+        "content": "S-3: 85.4 C la 2026-11-29T09:40:00",
+        "valid_from": "2026-11-29T09:40:00"
+      }
+    },
+    {
+      "id": "citire_S-4_2026-11-29T09:40",
+      "type": "Citire",
+      "properties": {
+        "valoare": 85.2,
+        "unitate": "C",
+        "moment": "2026-11-29T09:40:00",
+        "sursa": "date/scada_export.csv, rand 12",
+        "sarcina_pct": 62.0,
+        "temp_exterior_C": 4.0,
+        "content": "S-4: 85.2 C la 2026-11-29T09:40:00",
+        "valid_from": "2026-11-29T09:40:00"
+      }
+    },
+    {
+      "id": "citire_S-7_2026-11-29T09:40",
+      "type": "Citire",
+      "properties": {
+        "valoare": 70.2,
+        "unitate": "C",
+        "moment": "2026-11-29T09:40:00",
+        "sursa": "date/scada_export.csv, rand 13",
+        "sarcina_pct": 61.0,
+        "temp_exterior_C": 4.0,
+        "content": "S-7: 70.2 C la 2026-11-29T09:40:00",
+        "valid_from": "2026-11-29T09:40:00"
+      }
+    },
+    {
+      "id": "citire_S-3_2026-11-30T09:40",
+      "type": "Citire",
+      "properties": {
+        "valoare": 86.9,
+        "unitate": "C",
+        "moment": "2026-11-30T09:40:00",
+        "sursa": "date/scada_export.csv, rand 14",
+        "sarcina_pct": 63.0,
+        "temp_exterior_C": 5.0,
+        "content": "S-3: 86.9 C la 2026-11-30T09:40:00",
+        "valid_from": "2026-11-30T09:40:00"
+      }
+    },
+    {
+      "id": "citire_S-4_2026-11-30T09:40",
+      "type": "Citire",
+      "properties": {
+        "valoare": 86.6,
+        "unitate": "C",
+        "moment": "2026-11-30T09:40:00",
+        "sursa": "date/scada_export.csv, rand 15",
+        "sarcina_pct": 63.0,
+        "temp_exterior_C": 5.0,
+        "content": "S-4: 86.6 C la 2026-11-30T09:40:00",
+        "valid_from": "2026-11-30T09:40:00"
+      }
+    },
+    {
+      "id": "citire_S-7_2026-11-30T09:40",
+      "type": "Citire",
+      "properties": {
+        "valoare": 70.0,
+        "unitate": "C",
+        "moment": "2026-11-30T09:40:00",
+        "sursa": "date/scada_export.csv, rand 16",
+        "sarcina_pct": 61.0,
+        "temp_exterior_C": 5.0,
+        "content": "S-7: 70.0 C la 2026-11-30T09:40:00",
+        "valid_from": "2026-11-30T09:40:00"
+      }
+    },
+    {
+      "id": "citire_S-3_2026-12-01T09:40",
+      "type": "Citire",
+      "properties": {
+        "valoare": 87.0,
+        "unitate": "C",
+        "moment": "2026-12-01T09:40:00",
+        "sursa": "date/scada_export.csv, rand 17",
+        "sarcina_pct": 62.0,
+        "temp_exterior_C": 6.0,
+        "content": "S-3: 87.0 C la 2026-12-01T09:40:00",
+        "valid_from": "2026-12-01T09:40:00"
+      }
+    },
+    {
+      "id": "CONFLICT_citire_S-3_2026-12-01T09:40",
+      "type": "Conflict",
+      "properties": {
+        "valori": "[87.0, 91.0]",
+        "surse": "['date/scada_export.csv', 'date/historian_export.csv']",
+        "rezolvare": "pastrat SCADA: SCADA citeste direct senzorul; historian-ul primeste datele cu agregare si a avut erori de sincronizare in trecut",
+        "rezolvat_de": "Elena Marin, inginer de performanta",
+        "content": "Valori diferite: [87.0, 91.0]",
+        "valid_from": "2026-12-01T09:40:00"
+      }
+    },
+    {
+      "id": "citire_S-4_2026-12-01T09:40",
+      "type": "Citire",
+      "properties": {
+        "valoare": 86.8,
+        "unitate": "C",
+        "moment": "2026-12-01T09:40:00",
+        "sursa": "date/scada_export.csv, rand 18",
+        "sarcina_pct": 62.0,
+        "temp_exterior_C": 6.0,
+        "content": "S-4: 86.8 C la 2026-12-01T09:40:00",
+        "valid_from": "2026-12-01T09:40:00"
+      }
+    },
+    {
+      "id": "citire_S-7_2026-12-01T09:40",
+      "type": "Citire",
+      "properties": {
+        "valoare": 69.7,
+        "unitate": "C",
+        "moment": "2026-12-01T09:40:00",
+        "sursa": "date/scada_export.csv, rand 19",
+        "sarcina_pct": 60.0,
+        "temp_exterior_C": 6.0,
+        "content": "S-7: 69.7 C la 2026-12-01T09:40:00",
+        "valid_from": "2026-12-01T09:40:00"
+      }
+    },
+    {
+      "id": "DOC-2026-031",
+      "type": "Document",
+      "properties": {
+        "nota": "Pompa de racire P-2: zgomot usor crescut la pornire, de urmarit",
+        "sursa": "date/raport_mentenanta_martie.txt",
+        "content": "Raport de mentenanta nr. 2026-031 (12 martie 2026)",
+        "valid_from": "2026-03-12T00:00:00"
+      }
+    },
+    {
+      "id": "P-2",
+      "type": "Componenta",
+      "properties": {
+        "sursa": "date/raport_mentenanta_martie.txt",
+        "content": "Pompa de racire P-2"
+      }
+    },
+    {
+      "id": "pers_andrei_ionescu",
+      "type": "Persoana",
+      "properties": {
+        "functie": "tehnician mentenanta",
+        "content": "Andrei Ionescu"
+      }
+    },
+    {
+      "id": "R-12",
+      "type": "Regula",
+      "properties": {
+        "prag": 85.0,
+        "zile": 3,
+        "sursa": "date/procedura_R12.txt",
+        "content": "R-12: Inspectie la supraincalzire repetata",
+        "valid_from": "2025-01-01T00:00:00"
+      }
+    },
+    {
+      "id": "DEC-2026-04-T09",
+      "type": "decision",
+      "properties": {
+        "category": "mentenanta",
+        "reasoning": "Productie solara mare in aprilie; inspectia a fost amanata cu doua saptamani",
+        "outcome": "Inspectie amanata. Avarie la T-09 dupa 9 zile: pompa de racire defecta, 6 ore fara productie",
+        "confidence": 0.6,
+        "timestamp": "2026-04-03T08:00:00",
+        "decision_maker": "Ioana Radu",
+        "reasoning_embedding": null,
+        "node2vec_embedding": null,
+        "content": "Supraincalzire transformator T-09 trei zile la rand, fara cauza externa",
+        "valid_from": "2026-04-03T08:00:00"
+      }
+    }
+  ],
+  "edges": [
+    {
+      "id": "e4251c1d-6b9a-5837-8816-ea8067ff2f4b",
+      "familyId": "e4251c1d-6b9a-5837-8816-ea8067ff2f4b",
+      "source_id": "Parc Solar Arad",
+      "target_id": "T-14",
+      "type": "CONTINE",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "e7a8f6aa-fe9b-5c95-8187-a8b5dde6858c",
+      "familyId": "e7a8f6aa-fe9b-5c95-8187-a8b5dde6858c",
+      "source_id": "Parc Solar Arad",
+      "target_id": "T-22",
+      "type": "CONTINE",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "a4396e6a-7b81-5724-8036-c92b2e541f2b",
+      "familyId": "a4396e6a-7b81-5724-8036-c92b2e541f2b",
+      "source_id": "Parc Solar Timis",
+      "target_id": "T-09",
+      "type": "CONTINE",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "88949e9b-4a78-5440-be64-3de5e8523874",
+      "familyId": "88949e9b-4a78-5440-be64-3de5e8523874",
+      "source_id": "T-14",
+      "target_id": "S-3",
+      "type": "ARE_SENZOR",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "8a597e9a-8a86-56bf-bcff-0a06f70ee9b9",
+      "familyId": "8a597e9a-8a86-56bf-bcff-0a06f70ee9b9",
+      "source_id": "T-14",
+      "target_id": "S-4",
+      "type": "ARE_SENZOR",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "179be002-f447-5af9-9260-f59a26408b81",
+      "familyId": "179be002-f447-5af9-9260-f59a26408b81",
+      "source_id": "T-22",
+      "target_id": "S-7",
+      "type": "ARE_SENZOR",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "2629bb49-ae07-5ca8-bb4d-e88fcdf84629",
+      "familyId": "2629bb49-ae07-5ca8-bb4d-e88fcdf84629",
+      "source_id": "S-3",
+      "target_id": "citire_S-3_2026-09-01T09:40",
+      "type": "A_MASURAT",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "aa71af74-5880-59e8-bb39-b80c8a7582ee",
+      "familyId": "aa71af74-5880-59e8-bb39-b80c8a7582ee",
+      "source_id": "S-4",
+      "target_id": "citire_S-4_2026-09-01T09:40",
+      "type": "A_MASURAT",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "a4813299-ba8a-5410-8dc6-b074d11fc477",
+      "familyId": "a4813299-ba8a-5410-8dc6-b074d11fc477",
+      "source_id": "S-7",
+      "target_id": "citire_S-7_2026-09-01T09:40",
+      "type": "A_MASURAT",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "9fcc1edc-26e0-5fe1-8c79-d7f6eb98aea9",
+      "familyId": "9fcc1edc-26e0-5fe1-8c79-d7f6eb98aea9",
+      "source_id": "S-3",
+      "target_id": "citire_S-3_2026-11-27T09:40",
+      "type": "A_MASURAT",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "73f6c204-d43b-5f18-9d82-ac9c6c8ea35f",
+      "familyId": "73f6c204-d43b-5f18-9d82-ac9c6c8ea35f",
+      "source_id": "S-4",
+      "target_id": "citire_S-4_2026-11-27T09:40",
+      "type": "A_MASURAT",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "a37af20a-aa00-5809-88fc-25328195e2a0",
+      "familyId": "a37af20a-aa00-5809-88fc-25328195e2a0",
+      "source_id": "S-7",
+      "target_id": "citire_S-7_2026-11-27T09:40",
+      "type": "A_MASURAT",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "05bb6603-b9a8-5946-a014-29410d16be00",
+      "familyId": "05bb6603-b9a8-5946-a014-29410d16be00",
+      "source_id": "S-3",
+      "target_id": "citire_S-3_2026-11-28T09:40",
+      "type": "A_MASURAT",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "3505e6d3-f6f5-5082-a836-2712df6b6352",
+      "familyId": "3505e6d3-f6f5-5082-a836-2712df6b6352",
+      "source_id": "S-4",
+      "target_id": "citire_S-4_2026-11-28T09:40",
+      "type": "A_MASURAT",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "78a2e637-f46b-5930-9292-ea3b10bb9f3b",
+      "familyId": "78a2e637-f46b-5930-9292-ea3b10bb9f3b",
+      "source_id": "S-7",
+      "target_id": "citire_S-7_2026-11-28T09:40",
+      "type": "A_MASURAT",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "e43448d4-4093-52b1-a437-6a248cb67e48",
+      "familyId": "e43448d4-4093-52b1-a437-6a248cb67e48",
+      "source_id": "S-3",
+      "target_id": "citire_S-3_2026-11-29T09:40",
+      "type": "A_MASURAT",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "b5ebfb9f-2918-539e-86b3-58ae4475e42f",
+      "familyId": "b5ebfb9f-2918-539e-86b3-58ae4475e42f",
+      "source_id": "S-4",
+      "target_id": "citire_S-4_2026-11-29T09:40",
+      "type": "A_MASURAT",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "dd4c34b8-f895-5cca-9c80-ed75cc748e72",
+      "familyId": "dd4c34b8-f895-5cca-9c80-ed75cc748e72",
+      "source_id": "S-7",
+      "target_id": "citire_S-7_2026-11-29T09:40",
+      "type": "A_MASURAT",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "4b9e15e7-a7a7-5a52-814d-debce06bc4b9",
+      "familyId": "4b9e15e7-a7a7-5a52-814d-debce06bc4b9",
+      "source_id": "S-3",
+      "target_id": "citire_S-3_2026-11-30T09:40",
+      "type": "A_MASURAT",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "36180e4d-0a2c-53cc-8c6f-69b1b3a3c424",
+      "familyId": "36180e4d-0a2c-53cc-8c6f-69b1b3a3c424",
+      "source_id": "S-4",
+      "target_id": "citire_S-4_2026-11-30T09:40",
+      "type": "A_MASURAT",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "f9b4f69e-49ed-5bb9-9011-e60dde1448cb",
+      "familyId": "f9b4f69e-49ed-5bb9-9011-e60dde1448cb",
+      "source_id": "S-7",
+      "target_id": "citire_S-7_2026-11-30T09:40",
+      "type": "A_MASURAT",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "d1b7d653-a33e-55dd-9b13-e0ab344c261f",
+      "familyId": "d1b7d653-a33e-55dd-9b13-e0ab344c261f",
+      "source_id": "S-3",
+      "target_id": "citire_S-3_2026-12-01T09:40",
+      "type": "A_MASURAT",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "65584cc3-5668-537f-838b-55582ea5fcf4",
+      "familyId": "65584cc3-5668-537f-838b-55582ea5fcf4",
+      "source_id": "citire_S-3_2026-12-01T09:40",
+      "target_id": "CONFLICT_citire_S-3_2026-12-01T09:40",
+      "type": "ARE_CONFLICT",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "53e58782-2ebc-5df4-a30c-895c00024a8c",
+      "familyId": "53e58782-2ebc-5df4-a30c-895c00024a8c",
+      "source_id": "S-4",
+      "target_id": "citire_S-4_2026-12-01T09:40",
+      "type": "A_MASURAT",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "b7b1728a-b187-5be1-8161-3197ec933af1",
+      "familyId": "b7b1728a-b187-5be1-8161-3197ec933af1",
+      "source_id": "S-7",
+      "target_id": "citire_S-7_2026-12-01T09:40",
+      "type": "A_MASURAT",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "6df77e5f-5785-5252-8cb2-1b004aeabfdd",
+      "familyId": "6df77e5f-5785-5252-8cb2-1b004aeabfdd",
+      "source_id": "T-14",
+      "target_id": "DOC-2026-031",
+      "type": "DESCRIS_IN",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "3ad1d13d-a4c0-5aa5-a3f6-c921e30679a2",
+      "familyId": "3ad1d13d-a4c0-5aa5-a3f6-c921e30679a2",
+      "source_id": "T-14",
+      "target_id": "P-2",
+      "type": "ARE_COMPONENTA",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "004dabe4-2279-58d4-9e71-e8205c097871",
+      "familyId": "004dabe4-2279-58d4-9e71-e8205c097871",
+      "source_id": "DOC-2026-031",
+      "target_id": "pers_andrei_ionescu",
+      "type": "SEMNAT_DE",
+      "weight": 1.0,
+      "properties": {}
+    },
+    {
+      "id": "e8bda956-f296-5310-8ff2-d76cec0560e7",
+      "familyId": "e8bda956-f296-5310-8ff2-d76cec0560e7",
+      "source_id": "DEC-2026-04-T09",
+      "target_id": "T-09",
+      "type": "VIZEAZA",
+      "weight": 1.0,
+      "properties": {}
+    }
+  ],
+  "links": []
+}

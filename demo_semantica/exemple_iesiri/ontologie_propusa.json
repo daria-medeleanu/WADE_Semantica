@@ -1,0 +1,407 @@
+{
+  "uri": "https://exemplu.ro/solar#",
+  "name": "OntologieSolarPropusa",
+  "version": "1.0",
+  "classes": [
+    {
+      "name": "Transformator",
+      "uri": "https://exemplu.ro/Transformator",
+      "label": "Transformator",
+      "comment": "Class representing transformator entities",
+      "properties": [
+        "name",
+        "lot"
+      ],
+      "entity_count": 3,
+      "metadata": {
+        "inferred_from": "Transformator",
+        "inferred_count": 3
+      },
+      "@type": "owl:Class"
+    },
+    {
+      "name": "Parcsolar",
+      "uri": "https://exemplu.ro/Parcsolar",
+      "label": "Parcsolar",
+      "comment": "Class representing parcsolar entities",
+      "properties": [
+        "name"
+      ],
+      "entity_count": 2,
+      "metadata": {
+        "inferred_from": "ParcSolar",
+        "inferred_count": 2
+      },
+      "@type": "owl:Class"
+    },
+    {
+      "name": "Senzor",
+      "uri": "https://exemplu.ro/Senzor",
+      "label": "Senzor",
+      "comment": "Class representing senzor entities",
+      "properties": [
+        "name",
+        "lot"
+      ],
+      "entity_count": 3,
+      "metadata": {
+        "inferred_from": "Senzor",
+        "inferred_count": 3
+      },
+      "@type": "owl:Class"
+    },
+    {
+      "name": "Citire",
+      "uri": "https://exemplu.ro/Citire",
+      "label": "Citire",
+      "comment": "Class representing citire entities",
+      "properties": [
+        "name",
+        "valoare"
+      ],
+      "entity_count": 18,
+      "metadata": {
+        "inferred_from": "Citire",
+        "inferred_count": 18
+      },
+      "@type": "owl:Class"
+    },
+    {
+      "name": "Conflict",
+      "uri": "https://exemplu.ro/Conflict",
+      "label": "Conflict",
+      "comment": "Class representing conflict entities",
+      "properties": [
+        "name"
+      ],
+      "entity_count": 1,
+      "metadata": {
+        "inferred_from": "Conflict",
+        "inferred_count": 1
+      },
+      "@type": "owl:Class"
+    },
+    {
+      "name": "Document",
+      "uri": "https://exemplu.ro/Document",
+      "label": "Document",
+      "comment": "Class representing document entities",
+      "properties": [
+        "name"
+      ],
+      "entity_count": 1,
+      "metadata": {
+        "inferred_from": "Document",
+        "inferred_count": 1
+      },
+      "@type": "owl:Class"
+    },
+    {
+      "name": "Componenta",
+      "uri": "https://exemplu.ro/Componenta",
+      "label": "Componenta",
+      "comment": "Class representing componenta entities",
+      "properties": [
+        "name"
+      ],
+      "entity_count": 1,
+      "metadata": {
+        "inferred_from": "Componenta",
+        "inferred_count": 1
+      },
+      "@type": "owl:Class"
+    },
+    {
+      "name": "Persoana",
+      "uri": "https://exemplu.ro/Persoana",
+      "label": "Persoana",
+      "comment": "Class representing persoana entities",
+      "properties": [
+        "name",
+        "functie"
+      ],
+      "entity_count": 1,
+      "metadata": {
+        "inferred_from": "Persoana",
+        "inferred_count": 1
+      },
+      "@type": "owl:Class"
+    },
+    {
+      "name": "Regula",
+      "uri": "https://exemplu.ro/Regula",
+      "label": "Regula",
+      "comment": "Class representing regula entities",
+      "properties": [
+        "name",
+        "prag"
+      ],
+      "entity_count": 1,
+      "metadata": {
+        "inferred_from": "Regula",
+        "inferred_count": 1
+      },
+      "@type": "owl:Class"
+    },
+    {
+      "name": "Decizie",
+      "uri": "https://exemplu.ro/Decizie",
+      "label": "Decizie",
+      "comment": "Class representing decizie entities",
+      "properties": [
+        "name"
+      ],
+      "entity_count": 1,
+      "metadata": {
+        "inferred_from": "Decizie",
+        "inferred_count": 1
+      },
+      "@type": "owl:Class"
+    }
+  ],
+  "properties": [
+    {
+      "name": "contine",
+      "type": "object",
+      "uri": "https://exemplu.ro/contine",
+      "label": "contine",
+      "comment": "Object property representing CONTINE relationships",
+      "domain": [
+        "ParcSolar"
+      ],
+      "range": [
+        "Transformator"
+      ],
+      "metadata": {
+        "inferred_from": "CONTINE",
+        "occurrence_count": 3
+      },
+      "@type": "owl:ObjectProperty"
+    },
+    {
+      "name": "areSenzor",
+      "type": "object",
+      "uri": "https://exemplu.ro/areSenzor",
+      "label": "areSenzor",
+      "comment": "Object property representing ARE_SENZOR relationships",
+      "domain": [
+        "Transformator"
+      ],
+      "range": [
+        "Senzor"
+      ],
+      "metadata": {
+        "inferred_from": "ARE_SENZOR",
+        "occurrence_count": 3
+      },
+      "@type": "owl:ObjectProperty"
+    },
+    {
+      "name": "aMasurat",
+      "type": "object",
+      "uri": "https://exemplu.ro/aMasurat",
+      "label": "aMasurat",
+      "comment": "Object property representing A_MASURAT relationships",
+      "domain": [
+        "Senzor"
+      ],
+      "range": [
+        "Citire"
+      ],
+      "metadata": {
+        "inferred_from": "A_MASURAT",
+        "occurrence_count": 18
+      },
+      "@type": "owl:ObjectProperty"
+    },
+    {
+      "name": "areConflict",
+      "type": "object",
+      "uri": "https://exemplu.ro/areConflict",
+      "label": "areConflict",
+      "comment": "Object property representing ARE_CONFLICT relationships",
+      "domain": [
+        "Citire"
+      ],
+      "range": [
+        "Conflict"
+      ],
+      "metadata": {
+        "inferred_from": "ARE_CONFLICT",
+        "occurrence_count": 1
+      },
+      "@type": "owl:ObjectProperty"
+    },
+    {
+      "name": "descrisIn",
+      "type": "object",
+      "uri": "https://exemplu.ro/descrisIn",
+      "label": "descrisIn",
+      "comment": "Object property representing DESCRIS_IN relationships",
+      "domain": [
+        "Transformator"
+      ],
+      "range": [
+        "Document"
+      ],
+      "metadata": {
+        "inferred_from": "DESCRIS_IN",
+        "occurrence_count": 1
+      },
+      "@type": "owl:ObjectProperty"
+    },
+    {
+      "name": "areComponenta",
+      "type": "object",
+      "uri": "https://exemplu.ro/areComponenta",
+      "label": "areComponenta",
+      "comment": "Object property representing ARE_COMPONENTA relationships",
+      "domain": [
+        "Transformator"
+      ],
+      "range": [
+        "Componenta"
+      ],
+      "metadata": {
+        "inferred_from": "ARE_COMPONENTA",
+        "occurrence_count": 1
+      },
+      "@type": "owl:ObjectProperty"
+    },
+    {
+      "name": "semnatDe",
+      "type": "object",
+      "uri": "https://exemplu.ro/semnatDe",
+      "label": "semnatDe",
+      "comment": "Object property representing SEMNAT_DE relationships",
+      "domain": [
+        "Document"
+      ],
+      "range": [
+        "Persoana"
+      ],
+      "metadata": {
+        "inferred_from": "SEMNAT_DE",
+        "occurrence_count": 1
+      },
+      "@type": "owl:ObjectProperty"
+    },
+    {
+      "name": "vizeaza",
+      "type": "object",
+      "uri": "https://exemplu.ro/vizeaza",
+      "label": "vizeaza",
+      "comment": "Object property representing VIZEAZA relationships",
+      "domain": [
+        "Decizie"
+      ],
+      "range": [
+        "Transformator"
+      ],
+      "metadata": {
+        "inferred_from": "VIZEAZA",
+        "occurrence_count": 1
+      },
+      "@type": "owl:ObjectProperty"
+    },
+    {
+      "name": "name",
+      "type": "data",
+      "uri": "https://exemplu.ro/name",
+      "label": "name",
+      "comment": "Data property for name",
+      "domain": [
+        "Transformator",
+        "Parcsolar",
+        "Senzor",
+        "Citire",
+        "Conflict",
+        "Document",
+        "Componenta",
+        "Persoana",
+        "Regula",
+        "Decizie"
+      ],
+      "range": "xsd:string",
+      "metadata": {
+        "inferred_from": "name"
+      },
+      "@type": "owl:DatatypeProperty"
+    },
+    {
+      "name": "lot",
+      "type": "data",
+      "uri": "https://exemplu.ro/lot",
+      "label": "lot",
+      "comment": "Data property for lot",
+      "domain": [
+        "Transformator",
+        "Senzor"
+      ],
+      "range": "xsd:string",
+      "metadata": {
+        "inferred_from": "lot"
+      },
+      "@type": "owl:DatatypeProperty"
+    },
+    {
+      "name": "valoare",
+      "type": "data",
+      "uri": "https://exemplu.ro/valoare",
+      "label": "valoare",
+      "comment": "Data property for valoare",
+      "domain": [
+        "Citire"
+      ],
+      "range": "xsd:double",
+      "metadata": {
+        "inferred_from": "valoare"
+      },
+      "@type": "owl:DatatypeProperty"
+    },
+    {
+      "name": "functie",
+      "type": "data",
+      "uri": "https://exemplu.ro/functie",
+      "label": "functie",
+      "comment": "Data property for functie",
+      "domain": [
+        "Persoana"
+      ],
+      "range": "xsd:string",
+      "metadata": {
+        "inferred_from": "functie"
+      },
+      "@type": "owl:DatatypeProperty"
+    },
+    {
+      "name": "prag",
+      "type": "data",
+      "uri": "https://exemplu.ro/prag",
+      "label": "prag",
+      "comment": "Data property for prag",
+      "domain": [
+        "Regula"
+      ],
+      "range": "xsd:double",
+      "metadata": {
+        "inferred_from": "prag"
+      },
+      "@type": "owl:DatatypeProperty"
+    }
+  ],
+  "imports": [],
+  "metadata": {
+    "generated_at": "2026-12-09T22:12:45.497350",
+    "concept_count": 10,
+    "class_count": 10,
+    "property_count": 13
+  },
+  "validation": {
+    "valid": true,
+    "consistent": true,
+    "satisfiable": true,
+    "errors": [],
+    "warnings": []
+  }
+}

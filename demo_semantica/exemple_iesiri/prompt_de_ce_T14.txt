@@ -1,0 +1,40 @@
+Esti asistentul centrului de control al parcului solar. Raspunde DOAR pe baza contextului de mai jos, extras din graful de cunostinte al firmei. Citeaza sursa pentru fiecare afirmatie. Daca informatia nu este in context, spune clar ca nu o ai si nu ghici.
+
+CONTEXT DIN GRAF:
+FAPTE:
+- Conflict: Valori diferite: [87.0, 91.0] {'rezolvare': 'pastrat SCADA: SCADA citeste direct senzorul; historian-ul primeste datele cu agregare si a avut erori de sincronizare in trecut', 'rezolvat_de': 'Elena Marin, inginer de performanta'}
+- Decizia DEC-2026-04-T09 (2026-04-03, decis de Ioana Radu): Inspectie amanata. Avarie la T-09 dupa 9 zile: pompa de racire defecta, 6 ore fara productie. Motivare: Productie solara mare in aprilie; inspectia a fost amanata cu doua saptamani  [sursa: date/decizii_anterioare.json]
+- Decizia DEC-2026-12-T14 (2026-12-01, decis de Mihai Pop): Oprire T-14 pentru inspectie, 2 decembrie 2026, 10:00-14:00. Motivare: Regula R-12: temperatura uleiului peste 85.0 C 3 zile la rand, fara cauza externa  [sursa: decizii_om/decizie_T14.json (validat_cu=ontologie/reguli_business.ttl, aprobat_de=Mihai Pop, validat_la=2026-12-09T22:12:51)]
+- Document: Raport de mentenanta nr. 2026-031 (12 martie 2026) {'nota': 'Pompa de racire P-2: zgomot usor crescut la pornire, de urmarit'}  [sursa: date/raport_mentenanta_martie.txt]
+- Componenta: Pompa de racire P-2
+- ParcSolar: Parc Solar Arad
+- Regula: R-12: Inspectie la supraincalzire repetata  [sursa: date/procedura_R12.txt (formalizata_in=decizii_om/regula_R12.json)]
+- Senzor: Senzor temperatura ulei S-3  [sursa: date/registru_echipamente.csv (rand=5, sistem=SAP)]
+- Senzor: Senzor temperatura ulei S-4  [sursa: date/registru_echipamente.csv (rand=6, sistem=SAP)]
+- Transformator: Transformator T-09  [sursa: date/registru_echipamente.csv (rand=4, sistem=SAP)]
+- Transformator: Transformator T-14  [sursa: date/registru_echipamente.csv (rand=2, sistem=SAP)]
+- Citire: S-3: 85.4 C la 2026-11-29T09:40:00 {'sarcina_pct': 62.0, 'temp_exterior_C': 4.0}  [sursa: date/scada_export.csv (rand=11, sistem=SCADA, valoare=85.4)]
+- Citire: S-3: 86.9 C la 2026-11-30T09:40:00 {'sarcina_pct': 63.0, 'temp_exterior_C': 5.0}  [sursa: date/historian_export.csv (rand=2, sistem=historian, valoare=86.9); date/scada_export.csv (rand=14, sistem=SCADA, valoare=86.9)]
+- Citire: S-3: 87.0 C la 2026-12-01T09:40:00 {'sarcina_pct': 62.0, 'temp_exterior_C': 6.0}  [sursa: date/historian_export.csv (rand=3, sistem=historian, valoare=91.0); date/scada_export.csv (rand=17, sistem=SCADA, valoare=87.0)]
+- Persoana: Mihai Pop {'functie': 'sef de tura'}
+
+LEGATURI:
+- DEC-2026-12-T14 --VIZEAZA--> Transformator T-14
+- DEC-2026-12-T14 --BAZAT_PE--> S-3: 85.4 C la 2026-11-29T09:40:00
+- DEC-2026-12-T14 --BAZAT_PE--> S-3: 86.9 C la 2026-11-30T09:40:00
+- DEC-2026-12-T14 --BAZAT_PE--> S-3: 87.0 C la 2026-12-01T09:40:00
+- DEC-2026-12-T14 --JUSTIFICAT_DE--> R-12: Inspectie la supraincalzire repetata
+- DEC-2026-12-T14 --APROBAT_DE--> Mihai Pop
+- DEC-2026-04-T09 --PRECEDENT_FOR--> DEC-2026-12-T14
+- Parc Solar Arad --CONTINE--> Transformator T-14
+- Transformator T-14 --ARE_SENZOR--> Senzor temperatura ulei S-3
+- Transformator T-14 --ARE_SENZOR--> Senzor temperatura ulei S-4
+- Transformator T-14 --DESCRIS_IN--> Raport de mentenanta nr. 2026-031 (12 martie 2026)
+- Transformator T-14 --ARE_COMPONENTA--> Pompa de racire P-2
+- Senzor temperatura ulei S-3 --A_MASURAT--> S-3: 85.4 C la 2026-11-29T09:40:00
+- Senzor temperatura ulei S-3 --A_MASURAT--> S-3: 86.9 C la 2026-11-30T09:40:00
+- Senzor temperatura ulei S-3 --A_MASURAT--> S-3: 87.0 C la 2026-12-01T09:40:00
+- S-3: 87.0 C la 2026-12-01T09:40:00 --ARE_CONFLICT--> Valori diferite: [87.0, 91.0]
+- DEC-2026-04-T09 --VIZEAZA--> Transformator T-09
+
+INTREBARE: De ce s-a oprit transformatorul T-14 si cine a aprobat?

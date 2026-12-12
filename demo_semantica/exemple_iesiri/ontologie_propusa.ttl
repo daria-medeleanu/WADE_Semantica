@@ -1,0 +1,124 @@
+@prefix : <https://exemplu.ro/solar#> .
+@prefix owl: <http://www.w3.org/2002/07/owl#> .
+@prefix rdfs: <http://www.w3.org/2000/01/rdf-schema#> .
+@prefix xsd: <http://www.w3.org/2001/XMLSchema#> .
+
+<https://exemplu.ro/aMasurat> a owl:ObjectProperty ;
+    rdfs:label "aMasurat" ;
+    rdfs:domain <https://exemplu.ro/Senzor> ;
+    rdfs:range <https://exemplu.ro/Citire> .
+
+<https://exemplu.ro/areComponenta> a owl:ObjectProperty ;
+    rdfs:label "areComponenta" ;
+    rdfs:domain <https://exemplu.ro/Transformator> ;
+    rdfs:range <https://exemplu.ro/Componenta> .
+
+<https://exemplu.ro/areConflict> a owl:ObjectProperty ;
+    rdfs:label "areConflict" ;
+    rdfs:domain <https://exemplu.ro/Citire> ;
+    rdfs:range <https://exemplu.ro/Conflict> .
+
+<https://exemplu.ro/areSenzor> a owl:ObjectProperty ;
+    rdfs:label "areSenzor" ;
+    rdfs:domain <https://exemplu.ro/Transformator> ;
+    rdfs:range <https://exemplu.ro/Senzor> .
+
+<https://exemplu.ro/contine> a owl:ObjectProperty ;
+    rdfs:label "contine" ;
+    rdfs:domain <https://exemplu.ro/Parcsolar> ;
+    rdfs:range <https://exemplu.ro/Transformator> .
+
+<https://exemplu.ro/descrisIn> a owl:ObjectProperty ;
+    rdfs:label "descrisIn" ;
+    rdfs:domain <https://exemplu.ro/Transformator> ;
+    rdfs:range <https://exemplu.ro/Document> .
+
+<https://exemplu.ro/functie> a owl:DatatypeProperty ;
+    rdfs:label "functie" ;
+    rdfs:domain <https://exemplu.ro/Persoana> ;
+    rdfs:range xsd:string .
+
+<https://exemplu.ro/lot> a owl:DatatypeProperty ;
+    rdfs:label "lot" ;
+    rdfs:domain <https://exemplu.ro/Senzor>,
+        <https://exemplu.ro/Transformator> ;
+    rdfs:range xsd:string .
+
+<https://exemplu.ro/name> a owl:DatatypeProperty ;
+    rdfs:label "name" ;
+    rdfs:domain <https://exemplu.ro/Citire>,
+        <https://exemplu.ro/Componenta>,
+        <https://exemplu.ro/Conflict>,
+        <https://exemplu.ro/Decizie>,
+        <https://exemplu.ro/Document>,
+        <https://exemplu.ro/Parcsolar>,
+        <https://exemplu.ro/Persoana>,
+        <https://exemplu.ro/Regula>,
+        <https://exemplu.ro/Senzor>,
+        <https://exemplu.ro/Transformator> ;
+    rdfs:range xsd:string .
+
+<https://exemplu.ro/prag> a owl:DatatypeProperty ;
+    rdfs:label "prag" ;
+    rdfs:domain <https://exemplu.ro/Regula> ;
+    rdfs:range xsd:double .
+
+<https://exemplu.ro/semnatDe> a owl:ObjectProperty ;
+    rdfs:label "semnatDe" ;
+    rdfs:domain <https://exemplu.ro/Document> ;
+    rdfs:range <https://exemplu.ro/Persoana> .
+
+: a owl:Ontology ;
+    rdfs:label "OntologieSolarPropusa" ;
+    owl:versionInfo "1.0" .
+
+<https://exemplu.ro/valoare> a owl:DatatypeProperty ;
+    rdfs:label "valoare" ;
+    rdfs:domain <https://exemplu.ro/Citire> ;
+    rdfs:range xsd:double .
+
+<https://exemplu.ro/vizeaza> a owl:ObjectProperty ;
+    rdfs:label "vizeaza" ;
+    rdfs:domain <https://exemplu.ro/Decizie> ;
+    rdfs:range <https://exemplu.ro/Transformator> .
+
+<https://exemplu.ro/Componenta> a owl:Class ;
+    rdfs:label "Componenta" ;
+    rdfs:comment "Class representing componenta entities" .
+
+<https://exemplu.ro/Conflict> a owl:Class ;
+    rdfs:label "Conflict" ;
+    rdfs:comment "Class representing conflict entities" .
+
+<https://exemplu.ro/Decizie> a owl:Class ;
+    rdfs:label "Decizie" ;
+    rdfs:comment "Class representing decizie entities" .
+
+<https://exemplu.ro/Parcsolar> a owl:Class ;
+    rdfs:label "Parcsolar" ;
+    rdfs:comment "Class representing parcsolar entities" .
+
+<https://exemplu.ro/Regula> a owl:Class ;
+    rdfs:label "Regula" ;
+    rdfs:comment "Class representing regula entities" .
+
+<https://exemplu.ro/Document> a owl:Class ;
+    rdfs:label "Document" ;
+    rdfs:comment "Class representing document entities" .
+
+<https://exemplu.ro/Persoana> a owl:Class ;
+    rdfs:label "Persoana" ;
+    rdfs:comment "Class representing persoana entities" .
+
+<https://exemplu.ro/Citire> a owl:Class ;
+    rdfs:label "Citire" ;
+    rdfs:comment "Class representing citire entities" .
+
+<https://exemplu.ro/Senzor> a owl:Class ;
+    rdfs:label "Senzor" ;
+    rdfs:comment "Class representing senzor entities" .
+
+<https://exemplu.ro/Transformator> a owl:Class ;
+    rdfs:label "Transformator" ;
+    rdfs:comment "Class representing transformator entities" .
+
